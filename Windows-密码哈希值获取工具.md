@@ -12,4 +12,9 @@
     Mimikatz是法國人benjamin開發的一款功能強大的輕量級調試工具，本意是用來個人測試，但由於其功能強大，能夠直接讀取WindowsXP-2012等作業系統的明文密碼而聞名於滲透測試，可以說是滲透必備工具，從早期1.0版本到現在的2.1.1 20180205版本，其功能得到了很大的提升和擴展，最新版下載地址：[传送门](https://github.com/gentilkiwi/mimikatz/releases)
 5 . Windows Credentials Editor (WCE) 简介 
     WCE 是一款功能强大的 Windows 平台内网渗透工具，它可以列举登录会话，并且可以添加、改变和删除相关凭据（如 LM/NT hashes）。这些功能在内网渗透中能够被利用，例如，在 Windows 平台上执行绕过 hash 或者从内存中获取 NT/LM hashes（也可以从交互式登录、服务、远程桌面连接中获取）以用于进一步的攻击，而且体积也非常小，是内网渗透手必备工具。
+6 . 用 [reg](https://www.jb51.net/article/30078.htm) 命令导出文件
+    通过执行reg命令将SAM，SYSTEM 和 SECURITY文件内容导入到文件中命令执行如下：
+SAM `reg save hklm\sam sam.hive`
+SYSTEM `reg save hklm\system system.hive`\
+SECURITY `reg save hklm\security security.hive`
 
