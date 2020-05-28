@@ -1,12 +1,14 @@
 
 1 . GetHashes简介
-     GetHashes是insidepro.com公司早起开放的提取密码工具，目前最新版本为1.6，已经停止更新，其工具在SAMInside中可以获取。
+     GetHashes是insidepro.com公司早起开放的提取密码工具，目前最新版本为1.6，已经停止更新，其工具在SAMInside中可以获取。软件下载链接： [百度云  ](https://pan.baidu.com/s/1s8k9iv_pKf2udmwma_I69A )  （提取码 9bs8） [谷歌](https://drive.google.com/file/d/1zUNDpyEWFo4Mv-1jmlJTaP6T16XLsyCL/view?usp=sharing)
 
 2 . gsecdump 简介 
-     gsecdump目前最新版本为v2.0b5。由于其使用广泛，因此被谷歌浏览器及很多杀毒软件定义为病毒。现官方网站已经不提供下载地址，可以给官方（info@truesec.co） 发邮件获取。
+     gsecdump目前最新版本为v2.0b5。由于其使用广泛，因此被谷歌浏览器及很多杀毒软件定义为病毒。现官方网站已经不提供下载地址，可以给官方（info@truesec.co） 发邮件获取。软件下载链接：[百度](https://pan.baidu.com/s/11CevpsAixZb-5tJr7pwBZw )  （提取码：h1p1）  [谷歌](https://drive.google.com/file/d/1gclw2EkKT4iw7oBAx7jZysyXeBzZyVn1/view?usp=sharing)
 
 3 . Quarks PwDump 简介 
     Quarks PwDump 是 Quarkslab出品的一款用户密码获取开源的工具，目前最新版本为0.2b， 其完整源代码可以从 [GitHub](https://github.com/quarkslab/quarkspwdump) 上获取。 目前它支持windows/xp/2003/VIsta/7/8，且相当稳定。它可以获取windows 平台下多种类型的用户凭证，包括本地账户，域账号，缓存的域账户和 Bitlocker  详细见[维基百科](https://zh.wikipedia.org/zh-cn/BitLocker)
+
+[使用方法](https://www.cnblogs.com/-qing-/p/10517286.html)   软件下载： [百度](https://pan.baidu.com/s/1i_XQx5Qh2ZHehNwOjP9lYA ) （提取码：igxp）  [谷歌 ](https://drive.google.com/file/d/1eTzF0dlQYJyUH6X78MV_zjoUWE0PcB_M/view?usp=sharing)
 
 4. Pwdump 简介 
     [Pwdump使用例子](https://blog.csdn.net/whimewcm/article/details/85179264)
